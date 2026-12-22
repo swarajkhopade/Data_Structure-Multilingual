@@ -33,6 +33,7 @@ void InsertFirst(PPNODE first , int ino)
 int main()
 {
     PNODE head = NULL;
+    
 
     InsertFirst(&head , 51);
     InsertFirst(&head , 21);
